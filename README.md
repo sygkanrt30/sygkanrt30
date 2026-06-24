@@ -1,16 +1,26 @@
-## Hi there 👋
+# sygkanrt30
 
-<!--
-**sygkanrt30/sygkanrt30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Junior Java backend developer.
 
-Here are some ideas to get you started:
+## Open Source
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Contributing to:
+- Axelix
+
+---
+
+**Vyacheslav Yanin**  
+sygkanrt30  
+
+📍 Russia  
+📱 [Telegram](https://t.me/perunve)
+ 📱[email](slava.vy.2006@gmail.com)   
+
+## Stack
+
+Java · Spring Boot · Maven · PostgreSql · Gradle
+
+## Links
+
+- [GitHub](https://github.com/sygkanrt30)
+- [Telegram](https://t.me/perunve)
