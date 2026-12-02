@@ -9,7 +9,7 @@ Contributing to:
 
 ## Stack
 
-Java · Spring Boot · Maven · PostgreSql · Gradle
+Java/Kotlin · Spring Boot · Maven · PostgreSql · Gradle · Redis · Kafka · Spring Security · RabbitMq
 
 ## Links
 
